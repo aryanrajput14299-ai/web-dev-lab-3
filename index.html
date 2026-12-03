@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aryan Rajput | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#top" class="logo">Aryan Rajput</a>
+
+      <div class="header-controls">
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Toggle dark mode"
+          title="Toggle Dark / Light Theme"
+        >
+          🌙
+        </button>
+        <button
+          id="menu-toggle"
+          class="icon-btn menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          ☰
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section fade-in" aria-label="Hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-greeting">Hi, I am Aryan Rajput</h1>
+          <p class="hero-role" id="role-text" aria-label="Aspiring Software Developer">
+            Aspiring Software Developer
+          </p>
+          <p class="hero-subtitle">
+            1st-Year B.Tech CSE student at K.R. Mangalam University (Batch 2026–2030, Roll No. 2601010074),
+            exploring Software Engineering, DSA, and Web Development.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="https://github.com/aryan" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <!-- Place your profile image (e.g., profile.jpg) in this folder or update src -->
+          <img
+            src="profile.jpg"
+            alt="Aryan Rajput profile image"
+            class="profile-img"
+            onerror="this.src='https://via.placeholder.com/300x300/0047ab/ffffff?text=AR'"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section fade-in">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="about-text">
+          I am Aryan Rajput, a 1st-year, 1st-semester B.Tech Computer Science &amp; Engineering student
+          at K.R. Mangalam University in Gurugram, Haryana, India (2026–2030 batch). My career goal is
+          to grow into a Software Developer focused on Software Engineering, Data Structures &amp;
+          Algorithms (DSA), and Web Development, aiming to build impactful software for top MNCs
+          such as TCS, Google, Microsoft, and Apple.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section fade-in">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Python</h3>
+            <p>Programming &amp; Data Work</p>
+          </article>
+          <article class="skill-card">
+            <h3>C++</h3>
+            <p>Learning &amp; Core Problem Solving</p>
+          </article>
+          <article class="skill-card">
+            <h3>HTML &amp; CSS</h3>
+            <p>Web Structure &amp; Responsive Design</p>
+          </article>
+          <article class="skill-card">
+            <h3>Git &amp; GitHub</h3>
+            <p>Version Control (@aryan)</p>
+          </article>
+          <article class="skill-card">
+            <h3>Linux &amp; Bash</h3>
+            <p>Command Line &amp; Shell Scripting</p>
+          </article>
+          <article class="skill-card">
+            <h3>NumPy</h3>
+            <p>Basic Numerical Practice</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section fade-in">
+      <div class="container">
+        <div class="section-header-row">
+          <h2 class="section-title">My Projects</h2>
+          <div class="filter-group" role="group" aria-label="Filter projects by technology">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="python">Python</button>
+            <button type="button" class="filter-btn" data-filter="linux">Linux / Bash</button>
+            <button type="button" class="filter-btn" data-filter="web">Web</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-category="python">
+            <div>
+              <span class="badge">Python</span>
+              <h3>IPL Data Analytics</h3>
+              <p>
+                Exploratory data analysis project using Python to examine Indian Premier League
+                match and player statistics.
+              </p>
+            </div>
+            <a href="https://github.com/aryan" target="_blank" rel="noopener noreferrer" class="project-link">
+              View on GitHub &rarr;
+            </a>
+          </article>
+
+          <article class="project-card" data-category="linux">
+            <div>
+              <span class="badge">Linux, Bash</span>
+              <h3>Bash Shell Scripting</h3>
+              <p>
+                Shell scripts built in a Linux environment to automate routine command-line tasks
+                and system workflows.
+              </p>
+            </div>
+            <a href="https://github.com/aryan" target="_blank" rel="noopener noreferrer" class="project-link">
+              View on GitHub &rarr;
+            </a>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div>
+              <span class="badge badge-wip">Prototype &bull; Web Development</span>
+              <h3>BusBuddy (Prototype)</h3>
+              <p>
+                Early-stage web development prototype focused on making bus transit information and
+                planning easier to navigate.
+              </p>
+            </div>
+            <a href="https://github.com/aryan" target="_blank" rel="noopener noreferrer" class="project-link">
+              View on GitHub &rarr;
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section fade-in">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required />
+            <small class="error-msg" id="name-error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required />
+            <small class="error-msg" id="email-error"></small>
+          </div>
+
+          <div class="form-group">
+            <div class="label-row">
+              <label for="message">Message:</label>
+              <small id="char-count" class="char-count">0 / 300</small>
+            </div>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              maxlength="300"
+              placeholder="Write your message"
+              required
+            ></textarea>
+            <small class="error-msg" id="message-error"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-wrapper">
+      <p>&copy; <span id="year">2026</span> Aryan Rajput &bull; B.Tech CSE (2026–2030) &bull; Gurugram, Haryana, India</p>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <a href="#top" id="back-to-top" class="back-to-top" aria-label="Back to top">&uarr; Back to Top</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
